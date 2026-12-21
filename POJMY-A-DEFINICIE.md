@@ -56,7 +56,8 @@ Znak `×` tu vyjadruje spoločné skúmanie samostatných rozmerov. Nie je autom
 
 # Zmysel
 
-Zmysel vyjadruje hlbší význam prejavenej existencie pre konkrétnu individuálnu formu života.
+Zmysel vyjadruje hlbší význam prejavenej existencie pre konkrétnu individuálnu formu života. 
+Vnútorný zmysel je o tom, k čomu sme predurčení vo svojich predispozíciách a vonkajší zmysel hovorí o tom, ako sme ich dokázali používať, teda hovorí o našej ceste životom vo svete prejavených foriem existencie.
 
 Tá istá objektívne prejavená vec môže mať súčasne viac pravdivých zmyslov. Použitá letenka môže mať nulovú hodnotu ako cestovný doklad a zároveň nevyčísliteľnú hodnotu ako spomienka, zberateľský predmet, dôkaz alebo učebná pomôcka.
 
@@ -427,7 +428,7 @@ IDENTITA určuje, čím SUBJECT zostáva tým istým. IDENTIFIKÁTOR je označen
 
 ## AKTOR ≠ AUTORITA
 
-AKTOR úkon vykonáva. AUTORITA určuje oprávnenie daný úkon vykonať alebo potvrdiť.
+AKTOR úkon vykonáva. AUTORITA určuje úroveň zodpovednosti, ktorú sme schopní uniesť, za predpokladu efektívneho nasadenia predispozícií, oprávnení a svojho prístupu k plneniu povinností, zo zodpovednosti vyplývajúcich.
 
 ## ÚKON ≠ NÁSLEDOK
 
@@ -450,3 +451,65 @@ PLATNOSŤ vyjadruje súlad s kritériami vzniku a trvania. ÚČINNOSŤ vyjadruje
 VALIDÁCIA je posúdenie podľa kritérií. PRAVDA nie je výsledkom autority Validácie, ale predmetom samostatného skúmania vzťahu tvrdenia ku skutočnosti.
 
 Tieto rozlíšenia tvoria jadro METODIKY a musia byť zachované vo všetkých nadväzujúcich dokumentoch, procesoch a implementáciách.
+
+---
+
+# PREDISPOZÍCIA
+
+PREDISPOZÍCIA je vstupná výbava, potenciál alebo vloha priradená k SUBJECT-u na začiatku skúmaného obdobia alebo cyklu.
+
+PREDISPOZÍCIA sama osebe neurčuje úroveň AUTORITY ani právo na prevzatie záväzku. Hodnotí sa binárne `[1/0]` ako samostatná podmienka pred vstupom do roly.
+
+---
+
+# REALIZÁCIA (ŽIVOTNÝ OBRAZ)
+
+REALIZÁCIA je preukázaný priebeh a výsledok nakladania s PREDISPOZÍCIOU v čase a praxi SUBJECT-u.
+
+REALIZÁCIA sa overuje cez DÔKAZ a VALIDÁCIU `[1/0]`. Rozpor medzi PREDISPOZÍCIOU a REALIZÁCIOU (napr. `1` a `0`) signalizuje nevyužitý potenciál alebo nesúlad pre rolu, nie automaticky falsifikáciu samotného SUBJECT-u.
+
+---
+
+# SPÔSOBILOSŤ
+
+SPÔSOBILOSŤ je overená schopnosť AKTORA naplniť požiadavky konkrétneho rozsahu alebo záväzku na základe REALIZÁCIE, nie iba deklarácie alebo samotnej PREDISPOZÍCIE.
+
+---
+
+# SEDEM SLOBODNÝCH UMENÍ (TRIVIUM × QUADRIVIUM) V METODIKE
+
+Mapovanie siedmich slobodných umení na princípy a roviny skúmania slúži ako referenčný rámec na triedenie PREDISPOZÍCIE, REALIZÁCIE a SPÔSOBILOSTI (každá položka sa vyhodnocuje binárne `[1/0]`):
+
+- **Gramatika** (Trivium) — štruktúra vstupu, kód a vymedzenie významu (väzba na `X × Y` / mentálny rámec).
+- **Dialektika** (Trivium) — práca s protikladmi, rozlíšenie a hľadanie rovnovážneho stredu (väzba na polárne posúdenie).
+- **Rétorika** (Trivium) — vedomé vyslanie impulzu a prevzatie kauzálneho záväzku (väzba na `ÚKON` a `NÁSLEDOK`).
+- **Aritmetika** (Quadrivium) — pomery, počty a zachovanie invariantov naprieč úrovňami.
+- **Geometria** (Quadrivium) — usporiadanie komplementárnych zložiek do stabilnej formy.
+- **Hudba** (Quadrivium) — rezonancia, frekvencia a udržiavanie dynamiky prejavu.
+- **Astronómia** (Quadrivium) — cykly, periódy a časové načasovanie (väzba na `T` a `S`).
+
+---
+
+# VÄZBA NA AUTORITU PRED ZÁVÄZKOM
+
+Posúdenie vstupu do záväzku oddeľuje:
+
+1. Overenie výbavy a jej prejavu v 7 umeniach (`PREDISPOZÍCIA [1/0]`, `REALIZÁCIA [1/0]`).
+2. Funkčnú AUTORITU konkrétnej roly (oprávnenia, povinnosti, zodpovednosť v režime `[1/0]`).
+
+SPÔSOBILOSŤ je nutným predpokladom pre udelenie oprávnenia v príslušnej doméne; bez nej zostáva oprávnenie nevalidované.
+
+---
+
+# DOPLNENÉ ZÁKLADNÉ DISTINKCIE
+
+PREDISPOZÍCIA ≠ REALIZÁCIA
+SPÔSOBILOSŤ ≠ OPRÁVNENIE
+
+## PREDISPOZÍCIA ≠ REALIZÁCIA
+
+PREDISPOZÍCIA je vstupná výbava alebo vloha. REALIZÁCIA je overený priebeh a výsledok jej uplatnenia v živote.
+
+## SPÔSOBILOSŤ ≠ OPRÁVNENIE
+
+SPÔSOBILOSŤ je preukázaná schopnosť vykonať úlohu. OPRÁVNENIE je normatívne vymedzený rozsah, v ktorom smie AKTOR konať.
