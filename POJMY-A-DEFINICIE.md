@@ -56,8 +56,10 @@ Znak `×` tu vyjadruje spoločné skúmanie samostatných rozmerov. Nie je autom
 
 # Zmysel
 
-Zmysel vyjadruje hlbší význam prejavenej existencie pre konkrétnu individuálnu formu života. 
-Vnútorný zmysel je o tom, k čomu sme predurčení vo svojich predispozíciách a vonkajší zmysel hovorí o tom, ako sme ich dokázali používať, teda hovorí o našej ceste životom vo svete prejavených foriem existencie.
+Zmysel vyjadruje hlbší význam prejavenej existencie pre konkrétnu individuálnu formu života.
+
+* **Vnútorný zmysel** určuje, k čomu je forma predurčená vo svojich PREDISPOZÍCIÁCH (vstupná výbava).
+* **Vonkajší zmysel** vyjadruje, ako tieto predispozície dokázala používať v čase a praxi – teda jej REALIZÁCIU (životný obraz) vo svete prejavených foriem existencie.
 
 Tá istá objektívne prejavená vec môže mať súčasne viac pravdivých zmyslov. Použitá letenka môže mať nulovú hodnotu ako cestovný doklad a zároveň nevyčísliteľnú hodnotu ako spomienka, zberateľský predmet, dôkaz alebo učebná pomôcka.
 
@@ -106,7 +108,7 @@ Viaceré rozdielne subjektívne zmysly môžu byť súčasne pravdivé, ak patri
 
 # Roviny a rozmery života
 
-Každá rovina sa hodnotí plocho a samostatne. Nemusí vytvárať jednu úplnú priestorovú maticu so všetkými ostatnými rovinami.
+Každá rovina sa hodnotí plocho a samostatne. Nemusí vytvárať jednu úplnú priestorovú maticu so všetými ostatnými rovinami.
 
 V pracovnom modeli METODIKY:
 
@@ -242,12 +244,12 @@ Jedna otázka môže mať veľa hodnotiacich záznamov pre rozdielne predmety, p
 
 Oddelenie umožňuje spätne zistiť:
 
-- na akú otázku sa odpovedalo,
-- čo bolo hodnotené,
-- prečo vznikla hodnota `1` alebo `0`,
-- o aký dôkaz sa odpoveď opierala,
-- kto alebo čo ju validovalo,
-- v akom rozsahu a čase výsledok platil.
+* na akú otázku sa odpovedalo,
+* čo bolo hodnotené,
+* prečo vznikla hodnota `1` alebo `0`,
+* o aký dôkaz sa odpoveď opierala,
+* kto alebo čo ju validovalo,
+* v akom rozsahu a čase výsledok platil.
 
 ---
 
@@ -294,9 +296,9 @@ Každý metodický úkon musí mať určiteľného AKTORA. Samotné vykonanie ú
 
 # AUTORITA
 
-AUTORITA je oprávnenie vykonať, potvrdiť, validovať, zmeniť, zrušiť alebo interpretovať metodický úkon alebo jeho výsledok v určenom rozsahu a kontexte.
+AUTORITA je oprávnenie vykonať, potvrdiť, validovať, zmeniť, zrušiť alebo interpretovať metodický úkon alebo jeho výsledok v určenom rozsahu a kontexte. V rovine rolí a záväzkov zároveň určuje úroveň zodpovednosti, ktorú je AKTOR schopný uniesť pri efektívnom nasadení predispozícií, oprávnení a prístupu k plneniu povinností.
 
-AUTORITA neurčuje pravdu. Určuje oprávnenie vykonať konkrétny metodický úkon.
+AUTORITA neurčuje pravdu. Určuje oprávnenie a únosnú mieru zodpovednosti v konkrétnom úkone alebo role.
 
 AUTORITA musí byť vždy viazaná na SUBJECT, rozsah, kontext, čas a druh oprávnenia.
 
@@ -408,52 +410,6 @@ SUBJECT
 
 ---
 
-# ZÁKLADNÉ DISTINKCIE
-
-Základné distinkcie chránia význam pojmov pred ich zamieňaním. Každá strana vzťahu označuje samostatný metodický pojem, ktorý sa nesmie automaticky nahradiť druhým.
-
-```text
-IDENTITA ≠ IDENTIFIKÁTOR
-AKTOR ≠ AUTORITA
-ÚKON ≠ NÁSLEDOK
-SKUTOČNOSŤ ≠ TVRDENIE
-DÔKAZ ≠ PRAVDA
-PLATNOSŤ ≠ ÚČINNOSŤ
-VALIDÁCIA ≠ PRAVDA
-```
-
-## IDENTITA ≠ IDENTIFIKÁTOR
-
-IDENTITA určuje, čím SUBJECT zostáva tým istým. IDENTIFIKÁTOR je označenie, pomocou ktorého sa SUBJECT rozpoznáva alebo vyhľadáva.
-
-## AKTOR ≠ AUTORITA
-
-AKTOR úkon vykonáva. AUTORITA určuje úroveň zodpovednosti, ktorú sme schopní uniesť, za predpokladu efektívneho nasadenia predispozícií, oprávnení a svojho prístupu k plneniu povinností, zo zodpovednosti vyplývajúcich.
-
-## ÚKON ≠ NÁSLEDOK
-
-ÚKON je vykonaná činnosť. NÁSLEDOK je stav alebo zmena stavu, ktorá v súvislosti s touto činnosťou vznikla.
-
-## SKUTOČNOSŤ ≠ TVRDENIE
-
-SKUTOČNOSŤ existuje alebo nastala. TVRDENIE je výrok, ktorý o nej niekto vytvoril.
-
-## DÔKAZ ≠ PRAVDA
-
-DÔKAZ je podklad použitý pri overovaní tvrdenia. PRAVDA nie je vytvorená ani určená samotnou existenciou dôkazu.
-
-## PLATNOSŤ ≠ ÚČINNOSŤ
-
-PLATNOSŤ vyjadruje súlad s kritériami vzniku a trvania. ÚČINNOSŤ vyjadruje schopnosť vyvolávať následky v určenom čase a rozsahu.
-
-## VALIDÁCIA ≠ PRAVDA
-
-VALIDÁCIA je posúdenie podľa kritérií. PRAVDA nie je výsledkom autority Validácie, ale predmetom samostatného skúmania vzťahu tvrdenia ku skutočnosti.
-
-Tieto rozlíšenia tvoria jadro METODIKY a musia byť zachované vo všetkých nadväzujúcich dokumentoch, procesoch a implementáciách.
-
----
-
 # PREDISPOZÍCIA
 
 PREDISPOZÍCIA je vstupná výbava, potenciál alebo vloha priradená k SUBJECT-u na začiatku skúmaného obdobia alebo cyklu.
@@ -480,13 +436,13 @@ SPÔSOBILOSŤ je overená schopnosť AKTORA naplniť požiadavky konkrétneho ro
 
 Mapovanie siedmich slobodných umení na princípy a roviny skúmania slúži ako referenčný rámec na triedenie PREDISPOZÍCIE, REALIZÁCIE a SPÔSOBILOSTI (každá položka sa vyhodnocuje binárne `[1/0]`):
 
-- **Gramatika** (Trivium) — štruktúra vstupu, kód a vymedzenie významu (väzba na `X × Y` / mentálny rámec).
-- **Dialektika** (Trivium) — práca s protikladmi, rozlíšenie a hľadanie rovnovážneho stredu (väzba na polárne posúdenie).
-- **Rétorika** (Trivium) — vedomé vyslanie impulzu a prevzatie kauzálneho záväzku (väzba na `ÚKON` a `NÁSLEDOK`).
-- **Aritmetika** (Quadrivium) — pomery, počty a zachovanie invariantov naprieč úrovňami.
-- **Geometria** (Quadrivium) — usporiadanie komplementárnych zložiek do stabilnej formy.
-- **Hudba** (Quadrivium) — rezonancia, frekvencia a udržiavanie dynamiky prejavu.
-- **Astronómia** (Quadrivium) — cykly, periódy a časové načasovanie (väzba na `T` a `S`).
+* **Gramatika** (Trivium) — štruktúra vstupu, kód a vymedzenie významu (väzba na `X × Y` / mentálny rámec).
+* **Dialektika** (Trivium) — práca s protikladmi, rozlíšenie a hľadanie rovnovážneho stredu (väzba na polárne posúdenie).
+* **Rétorika** (Trivium) — vedomé vyslanie impulzu a prevzatie kauzálneho záväzku (väzba na `ÚKON` a `NÁSLEDOK`).
+* **Aritmetika** (Quadrivium) — pomery, počty a zachovanie invariantov naprieč úrovňami.
+* **Geometria** (Quadrivium) — usporiadanie komplementárnych zložiek do stabilnej formy.
+* **Hudba** (Quadrivium) — rezonancia, frekvencia a udržiavanie dynamiky prejavu.
+* **Astronómia** (Quadrivium) — cykly, periódy a časové načasovanie (väzba na `T` a `S`).
 
 ---
 
@@ -501,10 +457,49 @@ SPÔSOBILOSŤ je nutným predpokladom pre udelenie oprávnenia v príslušnej do
 
 ---
 
-# DOPLNENÉ ZÁKLADNÉ DISTINKCIE
+# ZÁKLADNÉ DISTINKCIE
 
+Základné distinkcie chránia význam pojmov pred ich zamieňaním. Každá strana vzťahu označuje samostatný metodický pojem, ktorý sa nesmie automaticky nahradiť druhým.
+
+```text
+IDENTITA ≠ IDENTIFIKÁTOR
+AKTOR ≠ AUTORITA
+ÚKON ≠ NÁSLEDOK
+SKUTOČNOSŤ ≠ TVRDENIE
+DÔKAZ ≠ PRAVDA
+PLATNOSŤ ≠ ÚČINNOSŤ
+VALIDÁCIA ≠ PRAVDA
 PREDISPOZÍCIA ≠ REALIZÁCIA
 SPÔSOBILOSŤ ≠ OPRÁVNENIE
+```
+
+## IDENTITA ≠ IDENTIFIKÁTOR
+
+IDENTITA určuje, čím SUBJECT zostáva tým istým. IDENTIFIKÁTOR je označenie, pomocou ktorého sa SUBJECT rozpoznáva alebo vyhľadáva.
+
+## AKTOR ≠ AUTORITA
+
+AKTOR úkon vykonáva. AUTORITA určuje oprávnenie a únosnú mieru zodpovednosti AKTORA pri efektívnom nasadení predispozícií, oprávnení a prístupu k povinnostiam.
+
+## ÚKON ≠ NÁSLEDOK
+
+ÚKON je vykonaná činnosť. NÁSLEDOK je stav alebo zmena stavu, ktorá v súvislosti s touto činnosťou vznikla.
+
+## SKUTOČNOSŤ ≠ TVRDENIE
+
+SKUTOČNOSŤ existuje alebo nastala. TVRDENIE je výrok, ktorý o nej niekto vytvoril.
+
+## DÔKAZ ≠ PRAVDA
+
+DÔKAZ je podklad použitý pri overovaní tvrdenia. PRAVDA nie je vytvorená ani určená samotnou existenciou dôkazu.
+
+## PLATNOSŤ ≠ ÚČINNOSŤ
+
+PLATNOSŤ vyjadruje súlad s kritériami vzniku a trvania. ÚČINNOSŤ vyjadruje schopnosť vyvolávať následky v určenom čase a rozsahu.
+
+## VALIDÁCIA ≠ PRAVDA
+
+VALIDÁCIA je posúdenie podľa kritérií. PRAVDA nie je výsledkom autority Validácie, ale predmetom samostatného skúmania vzťahu tvrdenia ku skutočnosti.
 
 ## PREDISPOZÍCIA ≠ REALIZÁCIA
 
@@ -513,3 +508,5 @@ PREDISPOZÍCIA je vstupná výbava alebo vloha. REALIZÁCIA je overený priebeh 
 ## SPÔSOBILOSŤ ≠ OPRÁVNENIE
 
 SPÔSOBILOSŤ je preukázaná schopnosť vykonať úlohu. OPRÁVNENIE je normatívne vymedzený rozsah, v ktorom smie AKTOR konať.
+
+Tieto rozlíšenia tvoria jadro METODIKY a musia byť zachované vo všetkých nadväzujúcich dokumentoch, procesoch a implementáciách.
