@@ -42,6 +42,13 @@ Aby bolo možné otázku jednoznačne vyhodnotiť, musí byť z jej významu ur�
 8. v akom čase alebo rozsahu odpoveď platí.
 ```
 
+Pri hodnotení profilu a pripravenosti na rolu (pred záväzkom) sa k minimálnemu určeniu dopĺňa aj:
+
+```text
+9. ktorej oblasti zo 7 slobodných umení (Trivium × Quadrivium) sa otázka týka,
+10. či overuje PREDISPOZÍCIU (vnútorný zmysel / výbava) alebo REALIZÁCIU (vonkajší zmysel / životný obraz).
+```
+
 Nie všetky údaje musia byť súčasťou samotnej vety otázky. Musia však byť jednoznačne určené v kontexte jej použitia a hodnotiaceho záznamu.
 
 ---
@@ -61,8 +68,8 @@ Jedna elementárna otázka má primárne skúmať jeden rozmer.
 
 Ak veta súčasne vyžaduje odpoveď na viac rozmerov, musí sa buď:
 
-- rozložiť na samostatné elementárne otázky,
-- alebo musí byť výslovne určené, že ide o zložené hodnotenie samostatných odpovedí.
+* rozložiť na samostatné elementárne otázky,
+* alebo musí byť výslovne určené, že ide o zložené hodnotenie samostatných odpovedí.
 
 Zápis:
 
@@ -252,14 +259,44 @@ S = logický vzťah(Z, T)
 Otázka, ktorá pracuje so Z a T, musí určiť, aký vzťah skúma. Môže ísť napríklad o:
 
 ```text
-Z ∧ T   — obe podmienky musia platiť súčasne
-Z ∨ T   — platí aspoň jedna podmienka
-T → Z   — ak nastane T, musí platiť Z
-Z → T   — ak platí Z, musí byť určené alebo potvrdené T
-Z ⊕ T   — platí práve jedna podmienka
+Z ∧ T — obe podmienky musia platiť súčasne
+Z ∨ T — platí aspoň jedna podmienka
+T → Z — ak nastane T, musí platiť Z
+Z → T — ak platí Z, musí byť určené alebo potvrdené T
+Z ⊕ T — platí práve jedna podmienka
 ```
 
 Operátor nesmie byť doplnený automaticky podľa použitého slova „a“, „alebo“ či „ak“. Musí zodpovedať skutočnému významu otázky.
+
+---
+
+# Otázka v 7 slobodných umeniach (Trivium × Quadrivium)
+
+Pri hodnotení profilu človeka (pred prevzatím záväzku a udelením oprávnenia) sa pre každé zo siedmich umení kladú **dve samostatné binárne otázky `[1/0]`**:
+
+1. **Otázka predispozície (`Pd [1/0]`)** — overuje vstupnú výbavu (vnútorný zmysel): *má SUBJECT pre túto oblasť potvrdenú vlohu/predispozíciu?*
+2. **Otázka realizácie (`Rž [1/0]`)** — overuje životný obraz (vonkajší zmysel): *preukázal SUBJECT v doterajšej praxi, že s touto oblasťou vedome a funkčne naložil?*
+
+Tieto dve otázky sa nikdy nesmú spájať do jednej vety, pretože kombinácia `(Pd, Rž)` nesie diagnostický význam:
+
+```text
+(1, 1) — Zrelá predispozícia: talent je prítomný aj potvrdený praxou.
+(0, 1) — Vypracovaná spôsobilosť: bez výraznej vlohy, no potvrdené disciplínou a praxou.
+(1, 0) — Nespracovaný talent: potenciál existuje, ale chýba životný dôkaz realizácie.
+(0, 0) — Mimo domény: bez výbavy aj bez životnej stopy.
+```
+
+## Referenčná sada otázok pre `Trivium × Quadrivium`
+
+| Oblasť | Umenie | Princíp | Predispozícia (`Pd [1/0]`) | Realizácia (`Rž [1/0]`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Trivium** | Gramatika | Mentalizmus | Prejavuje SUBJECT vrodenú jasnosť v štruktúre myšlienky alebo kódu? | Vytváral SUBJECT v praxi zrozumiteľné a usporiadané definície alebo pravidlá? |
+| **Trivium** | Dialektika | Polarita | Rozlišuje SUBJECT prirodzene oba póly problému bez skĺzania do extrému? | Riešil SUBJECT konflikty hľadaním rovnovážneho stredu a syntézy? |
+| **Trivium** | Rétorika | Príčina a následok | Má SUBJECT prirodzenú schopnosť vyslať presný, jednoznačný impulz? | Niesol SUBJECT v doterajšom živote dôsledky svojich slov a sľubov? |
+| **Quadrivium** | Aritmetika | Korešpondencia | Rozpoznáva SUBJECT prirodzene pomery a vzorce naprieč úrovňami? | Udržiaval SUBJECT v praxi súlad medzi abstraktným plánom a reálnymi zdrojmi? |
+| **Quadrivium** | Geometria | Rod | Dokáže SUBJECT prirodzene spájať dopĺňajúce sa sily do celku? | Dokončil SUBJECT funkčné a udržateľné štruktúry alebo diela? |
+| **Quadrivium** | Hudba | Vibrácia | Má SUBJECT prirodzený cit pre dynamiku vzťahov, tón a rezonanciu? | Udržiaval SUBJECT v kolektíve alebo projekte živú energiu a súlad? |
+| **Quadrivium** | Astronómia | Rytmus | Vníma SUBJECT prirodzene cykly, periódy a správne načasovanie? | Rešpektoval SUBJECT v praxi fázy rastu, konsolidácie a obnovy bez preťaženia? |
 
 ---
 
@@ -270,12 +307,12 @@ Otázka je nástroj skúmania. Sama neobsahuje konkrétnu odpoveď na konkrétny
 Treba rozlišovať:
 
 ```text
-otázka             = čo a akým logickým spôsobom sa zisťuje
+otázka = čo a akým logickým spôsobom sa zisťuje
 predmet hodnotenia = na čo sa otázka práve používa
-odpoveď            = výsledok [1/0]
-dôkaz               = o čo sa výsledok opiera
-Validácia           = overenie správnosti výsledku
-Autorita Validácie  = oprávnenie Validáciu vykonať
+odpoveď = výsledok [1/0]
+dôkaz = o čo sa výsledok opiera
+Validácia = overenie správnosti výsledku
+Autorita Validácie = oprávnenie Validáciu vykonať
 ```
 
 Jedna otázka môže byť použitá mnohokrát na rôzne predmety, v rôznych časoch a s rôznymi výsledkami.
@@ -298,7 +335,7 @@ Skúma všeobecnú podmienku použiteľnú bez väzby na jediný konkrétny proj
 
 ## Atribútová otázka
 
-Skúma podmienku odvodenú pre určitú vlastnosť alebo vnútorný proces, napríklad Disciplínu ako atribút Zodpovednosti.
+Skúma podmienku odvodenú pre určitú vlastnosť alebo vnútorný proces, napríklad Disciplínu ako atribút Zodpovednosti alebo otázky predispozície a realizácie v 7 slobodných umeniach.
 
 ## Projektová otázka
 
@@ -317,6 +354,8 @@ Pred prijatím otázky treba overiť:
 □ Je predmet skúmania jednoznačne určený?
 □ Je význam použitých slov jednoznačný?
 □ Je určený rozmer X, Y, Z alebo T podľa toho, čo odpoveď potvrdzuje?
+□ Pri hodnotení profilu: je rozlíšené, či ide o PREDISPOZÍCIU (Pd) alebo REALIZÁCIU (Rž)?
+□ Pri hodnotení profilu: je určená príslušnosť k oblasti zo 7 slobodných umení?
 □ Umožňuje odpoveď [1/0] bez dohadu?
 □ Je známe, čo môže hodnotu 1 potvrdiť?
 □ Je známe, čo môže hodnota 0 znamenať?
@@ -337,6 +376,7 @@ Otázka ≠ dôkaz
 Otázka ≠ hodnotiaci záznam
 Otázka ≠ automaticky databázová entita s už určenou architektúrou
 Predmet otázky ≠ rozmer otázky
+PREDISPOZÍCIA (Pd) ≠ REALIZÁCIA (Rž)
 ```
 
 Elementárna otázka je základný logický nástroj METODIKY. Jej rozmer určuje druh skutočnosti overovanej odpoveďou. Jej technické uloženie možno navrhnúť až po potvrdení jej metodickej podstaty a vzťahov k rozmerom, odpovedi, dôkazu, Validácii a Autorite.
