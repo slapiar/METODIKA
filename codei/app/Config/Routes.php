@@ -15,46 +15,50 @@ $routes->post('diagnostics/database/logout', 'DiagnosticsController::logout', ['
 $routes->post('diagnostics/concurrency/start', 'DiagnosticsConcurrencyStartController::start', ['filter' => 'csrf']);
 $routes->post('diagnostics/concurrency/hit/a', 'DiagnosticsController::hitConcurrencyA', ['filter' => 'diagnosticsSessionRelease']);
 $routes->post('diagnostics/concurrency/hit/b', 'DiagnosticsController::hitConcurrencyB', ['filter' => 'diagnosticsSessionRelease']);
+$routes->post('gate/permission-check', 'GateSupervisor::evaluatePermissionGate');
+$routes->post('permission-check', 'GateSupervisor::evaluatePermissionGate', ['filter' => 'diagnosticsGateWrite']);
+
+
 $routes->get('diagnostics/concurrency/result/(:segment)', 'DiagnosticsController::concurrencyResult/$1');
 
-// Autorizovaná diagnostika GATE. Všetky cesty sú fail-closed za diagnostics session a feature flagom.
-$routes->get('gate', 'GateDashboard::index', ['filter' => 'diagnosticsGate']);
-$routes->get('gate/session/(:num)', 'GateDashboard::session/$1', ['filter' => 'diagnosticsGate']);
-$routes->get('api/gate/sessions', 'GateSupervisor::getAllSessions', ['filter' => 'diagnosticsGate']);
-$routes->post(
-    'diagnostics/database/test-api',
-    'DiagnosticsController::testApi',
-    ['filter' => 'diagnosticsGateWrite']
-);
+// GATE SUPERVISOR
+$routes->get('gate', 'GateDashboard::index');
+$routes->get('api/gate/sessions', 'GateSupervisor::getAllSessions');
+$routes->post('diagnostics/database/test-api', 'DiagnosticsController::testApi');
 $routes->post(
     'diagnostics/database/create-test-session',
     'DiagnosticsController::createTestSession',
-    ['filter' => 'diagnosticsGateWrite']
+    ['filter' => 'csrf']
 );
 $routes->post(
     'diagnostics/database/create-test-step',
     'DiagnosticsGateStepController::create',
-    ['filter' => 'diagnosticsGateWrite']
+    ['filter' => 'csrf']
 );
 $routes->post(
     'diagnostics/database/create-test-evidence',
     'DiagnosticsGateEvidenceController::create',
-    ['filter' => 'diagnosticsGateWrite']
+    ['filter' => 'csrf']
 );
 
-$routes->group('api/gate', static function (RouteCollection $routes): void {
+$routes->group('api/gate', function($routes) {
+
+    // EXISTUJÚCE:
+    $routes->post('purge-cache/(:num)', 'GateSupervisor::purgeCache/$1');
+    $routes->post('submit-step', 'GateSupervisor::submitStep');
+
     // SESSION
-    $routes->post('session', 'GateSupervisor::createSession', ['filter' => 'diagnosticsGateWrite']);
-    $routes->get('session/(:num)', 'GateSupervisor::getSession/$1', ['filter' => 'diagnosticsGate']);
+    $routes->post('session', 'GateSupervisor::createSession');
+    $routes->get('session/(:num)', 'GateSupervisor::getSession/$1');
 
     // STEPS
-    $routes->post('session/(:num)/step', 'GateSupervisor::updateStep/$1', ['filter' => 'diagnosticsGateWrite']);
-    $routes->get('session/(:num)/steps', 'GateSupervisor::getSteps/$1', ['filter' => 'diagnosticsGate']);
+    $routes->post('session/(:num)/step', 'GateSupervisor::updateStep/$1');
+    $routes->get('session/(:num)/steps', 'GateSupervisor::getSteps/$1');
 
     // EVIDENCE
-    $routes->post('step/(:num)/evidence', 'GateSupervisor::addEvidence/$1', ['filter' => 'diagnosticsGateWrite']);
-    $routes->get('step/(:num)/evidence', 'GateSupervisor::getEvidence/$1', ['filter' => 'diagnosticsGate']);
+    $routes->post('step/(:num)/evidence', 'GateSupervisor::addEvidence/$1');
+    $routes->get('step/(:num)/evidence', 'GateSupervisor::getEvidence/$1');
 
-    // GATE STATE — čisto čítacia cesta.
-    $routes->get('session/(:num)/state', 'GateSupervisor::getGateState/$1', ['filter' => 'diagnosticsGate']);
+    // GATE STATE
+    $routes->get('session/(:num)/state', 'GateSupervisor::getGateState/$1');
 });

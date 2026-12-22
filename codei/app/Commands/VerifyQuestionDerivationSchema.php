@@ -13,7 +13,7 @@ final class VerifyQuestionDerivationSchema extends BaseCommand
 {
     protected $group = 'METODIKA';
     protected $name = 'metodika:verify-question-schema';
-    protected $description = 'Čítaním INFORMATION_SCHEMA overí tabuľky, engine, collation a cudzie kľúče odvodzovania otázok.';
+    protected $description = 'Čítaním INFORMATION_SCHEMA overí tabuľky, stĺpce, engine, collation a cudzie kľúče odvodzovania otázok a profilovej brány.';
     protected $usage = 'metodika:verify-question-schema';
 
     private const EXPECTED_TABLES = [
@@ -25,6 +25,13 @@ final class VerifyQuestionDerivationSchema extends BaseCommand
         'question_derivation_candidates',
         'question_derivation_run_results',
         'question_derivation_traces',
+        'actor_profile_art_evaluations',
+        'role_permission_gate_checks',
+    ];
+
+    private const EXPECTED_CANDIDATE_COLUMNS = [
+        'liberal_art_code',
+        'assessment_aspect',
     ];
 
     public function run(array $params)
@@ -71,6 +78,32 @@ final class VerifyQuestionDerivationSchema extends BaseCommand
                     $exists ? (string) $row['ENGINE'] : 'chýba',
                     $exists ? (string) $row['TABLE_COLLATION'] : 'chýba',
                 ), $tableOk ? 'green' : 'red');
+            }
+
+            $colPlaceholders = implode(', ', array_fill(0, count(self::EXPECTED_CANDIDATE_COLUMNS), '?'));
+            $candidateCols = $db->query(
+                "SELECT COLUMN_NAME
+                   FROM INFORMATION_SCHEMA.COLUMNS
+                  WHERE TABLE_SCHEMA = ?
+                    AND TABLE_NAME = 'question_derivation_candidates'
+                    AND COLUMN_NAME IN ({$colPlaceholders})",
+                [$databaseName, ...self::EXPECTED_CANDIDATE_COLUMNS],
+            )->getResultArray();
+
+            $foundCandidateCols = array_map(
+                static fn(array $r): string => (string) $r['COLUMN_NAME'],
+                $candidateCols,
+            );
+
+            CLI::newLine();
+            CLI::write('Rozšírené stĺpce question_derivation_candidates:', 'yellow');
+            foreach (self::EXPECTED_CANDIDATE_COLUMNS as $colName) {
+                $present = in_array($colName, $foundCandidateCols, true);
+                $ok = $ok && $present;
+                CLI::write(
+                    sprintf('%-52s %s', $colName, $present ? 'OK' : 'CHÝBA'),
+                    $present ? 'green' : 'red',
+                );
             }
 
             $foreignKeys = $db->query(
